@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mayra Muñoz Pinto · Portfolio</title>
+  <meta name="description" content="Estudiante de Ingeniería en Sistemas (UTN FRM) y desarrolladora Full Stack Jr. Proyectos con Flutter, TypeScript, React, Node.js y PostgreSQL.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%23b4532a%22/%3E%3Ctext x=%2232%22 y=%2243%22 font-family=%22sans-serif%22 font-size=%2230%22 font-weight=%22700%22 fill=%22%23fff%22 text-anchor=%22middle%22%3EMM%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="topbar">
+    <nav class="nav" aria-label="Principal">
+      <a class="nav__brand" href="#inicio">Mayra Muñoz Pinto</a>
+      <ul class="nav__links">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- Inicio -->
+    <section class="hero" id="inicio">
+      <p class="hero__kicker">Mendoza, Argentina · Disponible para trabajar</p>
+      <h1 class="hero__title">Hola, soy Mayra.</h1>
+      <p class="hero__lead">
+        Estudiante de 4° año de Ingeniería en Sistemas de Información (UTN FRM) y desarrolladora
+        Full Stack Jr. Busco mi primera experiencia en IT: puesto junior, trainee o pasantía.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#proyectos">Ver proyectos</a>
+        <a class="btn" href="https://github.com/mayy58" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/mayra-mu%C3%B1oz-pinto-b177b821a/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section class="section" id="sobre-mi" aria-labelledby="sobre-mi-titulo">
+      <h2 class="section__title" id="sobre-mi-titulo">Sobre mí</h2>
+      <div class="about">
+        <div class="about__text">
+          <p>
+            Llegué a la programación después de más de 10 años trabajando en industria y administración,
+            en control de calidad, atención al cliente y gestión. En 2023 hice el bootcamp Full Stack de
+            Henry y en 2024 empecé Ingeniería en Sistemas en la UTN Facultad Regional Mendoza, donde hoy
+            curso 4° año.
+          </p>
+          <p>
+            Me gusta construir aplicaciones completas y entender cómo encajan las partes: la base de datos,
+            la API y la interfaz. De mi etapa anterior me traje la prolijidad y el foco en la calidad.
+          </p>
+        </div>
+        <aside class="about__card" aria-labelledby="como-trabajo">
+          <h3 id="como-trabajo">Cómo trabajo</h3>
+          <p>
+            Uso asistentes de IA (Claude, GitHub Copilot) como herramienta de desarrollo, con un método:
+          </p>
+          <ol>
+            <li>Escribo y apruebo una especificación con requisitos y escenarios antes de programar.</li>
+            <li>La IA me ayuda a implementar y yo reviso cada cambio.</li>
+            <li>Cada escenario tiene su test, y un cambio se cierra solo con todo en verde.</li>
+          </ol>
+          <p class="muted">
+            Lo cuento así porque es como trabajo hoy. Cada proyecto aclara qué parte hice yo.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section class="section" id="proyectos" aria-labelledby="proyectos-titulo">
+      <h2 class="section__title" id="proyectos-titulo">Proyectos</h2>
+
+      <article class="project project--featured">
+        <header class="project__header">
+          <p class="project__meta">Proyecto personal · 2026 · En desarrollo</p>
+          <h3 class="project__title">SmartRecipes Studio</h3>
+        </header>
+        <p class="project__summary">
+          Recetario personal para Android y web, pensado para cocineros caseros de Argentina.
+          Funciona sin internet y sin crear cuenta: todo se guarda en el dispositivo.
+        </p>
+        <ul class="project__list">
+          <li>Recetas con foto, ingredientes y pasos que se reordenan arrastrando.</li>
+          <li>Búsqueda, etiquetas y filtros, autocompletado con catálogo de ingredientes (marca sin TACC).</li>
+          <li>Escalado de porciones y lista de compras que suma ingredientes repetidos de varias recetas.</li>
+          <li>Más de 400 tests automatizados (cerca del 76% de cobertura).</li>
+        </ul>
+        <p class="project__role"><strong>Mi parte:</strong> proyecto individual. Definí las funcionalidades, escribí las especificaciones (OpenSpec) y desarrollé con asistentes de IA, revisando y testeando cada cambio.</p>
+        <ul class="tags" aria-label="Tecnologías">
+          <li>Flutter</li><li>Dart</li><li>Riverpod</li><li>go_router</li><li>SQLite (drift)</li><li>Material 3</li>
+        </ul>
+        <p class="project__links">
+          <!-- TODO: cambiar por el link cuando el repo sea público -->
+          <span class="muted">Repositorio: se publica próximamente.</span>
+        </p>
+      </article>
+
+      <div class="grid">
+        <article class="project">
+          <header class="project__header">
+            <p class="project__meta">Equipo de 6 · UTN FRM · Nov 2026</p>
+            <h3 class="project__title">Turnos Odontología</h3>
+          </header>
+          <p class="project__summary">
+            Sistema de turnos para un consultorio odontológico. Backend en Java con Spring Boot y PostgreSQL;
+            frontend web en TypeScript.
+          </p>
+          <p class="project__role"><strong>Mi parte:</strong> el frontend público. La base de la SPA que usó el resto del equipo (router, cliente HTTP con CSRF, sesión y login), la reserva online en 3 pasos sin registro y la gestión del turno por enlace para cancelar o reprogramar. Tests con Vitest y trabajo con pull requests.</p>
+          <ul class="tags" aria-label="Tecnologías">
+            <li>TypeScript</li><li>Vite</li><li>Vitest</li><li>API REST</li><li>Spring Boot (equipo)</li>
+          </ul>
+          <p class="project__links">
+            <!-- TODO: agregar link si el repo del equipo se hace público -->
+            <span class="muted">Repositorio del equipo (privado).</span>
+          </p>
+        </article>
+
+        <article class="project">
+          <header class="project__header">
+            <p class="project__meta">Equipo · Henry Bootcamp · 2023</p>
+            <h3 class="project__title">TukiMarket</h3>
+          </header>
+          <p class="project__summary">
+            E-commerce de compra y venta con usuarios, panel de administración, pagos con Mercado Pago
+            y login con Google. Proyecto final del bootcamp.
+          </p>
+          <p class="project__role"><strong>Mi parte:</strong> parte del backend (API con Express y PostgreSQL usando Sequelize) y la autenticación con Google.</p>
+          <ul class="tags" aria-label="Tecnologías">
+            <li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Sequelize</li><li>Mercado Pago</li><li>React</li>
+          </ul>
+          <p class="project__links">
+            <a href="https://github.com/mayy58/proyecto-final-Back" target="_blank" rel="noopener">Ver backend en GitHub</a>
+          </p>
+        </article>
+
+        <article class="project">
+          <header class="project__header">
+            <p class="project__meta">Trabajo colaborativo · Equipo de 6 · UTN FRM · 2026</p>
+            <h3 class="project__title">Sistema de Facturación</h3>
+          </header>
+          <p class="project__summary">
+            Gestión de facturas de venta con obtención del CAE de ARCA (ambiente de homologación, solo pruebas).
+            Facturas A, B y C con cálculo de IVA, filtros y paginación, impresión en PDF y exportación a PDF, Excel y TXT.
+          </p>
+          <p class="project__role"><strong>Mi parte:</strong> lo armamos desde cero entre todos y lo fuimos agrandando a medida que avanzaba la materia, repartiendo las tareas según quién estaba disponible.</p>
+          <ul class="tags" aria-label="Tecnologías">
+            <li>Java 17</li><li>Spring Boot</li><li>MySQL</li><li>TypeScript</li><li>Vite</li><li>API REST</li>
+          </ul>
+          <p class="project__links">
+            <a href="https://github.com/Veronica22-stack/TP_Crud_Factura_Venta_Grupo_17_Turno_Tarde" target="_blank" rel="noopener">Ver repositorio del equipo</a>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section class="section" id="habilidades" aria-labelledby="habilidades-titulo">
+      <h2 class="section__title" id="habilidades-titulo">Habilidades</h2>
+      <div class="skills">
+        <div class="skills__group">
+          <h3>Bases (facultad y bootcamp)</h3>
+          <ul class="tags">
+            <li>JavaScript</li><li>Java</li><li>SQL</li><li>HTML</li><li>CSS</li><li>Git y GitHub</li><li>Nociones de TypeScript</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3>Usadas en proyectos</h3>
+          <ul class="tags">
+            <li>React</li><li>Node.js</li><li>Express</li><li>TypeScript</li><li>Vite</li><li>Vitest</li><li>Flutter / Dart</li><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>APIs REST</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3>Forma de trabajo</h3>
+          <ul class="tags">
+            <li>Desarrollo guiado por especificaciones (OpenSpec)</li><li>Agentes de IA (Claude, GitHub Copilot)</li><li>Tests automatizados</li><li>Pull requests</li><li>Scrum</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formación -->
+    <section class="section" id="formacion" aria-labelledby="formacion-titulo">
+      <h2 class="section__title" id="formacion-titulo">Formación</h2>
+      <ul class="timeline">
+        <li>
+          <p class="timeline__date">Marzo 2024 – actualidad</p>
+          <p class="timeline__title">Ingeniería en Sistemas de Información · UTN Facultad Regional Mendoza</p>
+          <p class="muted">Cursando 4° año. Materias relevantes: Análisis de Sistemas, Diseño de Sistemas, Desarrollo de Software y Bases de Datos.</p>
+        </li>
+        <li>
+          <p class="timeline__date">2023</p>
+          <p class="timeline__title">Full Stack Developer · Henry Bootcamp</p>
+          <p class="muted">Bootcamp intensivo de 6 meses. Después fui Teaching Assistant, acompañando a estudiantes con JavaScript, React y Node.js.</p>
+        </li>
+      </ul>
+      <p class="muted">Idiomas: español nativo · inglés intermedio (B1).</p>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section contact" id="contacto" aria-labelledby="contacto-titulo">
+      <h2 class="section__title" id="contacto-titulo">Contacto</h2>
+      <p>Si tenés una búsqueda junior, trainee o de pasantía, me encantaría charlar.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="mailto:mayrampinto@gmail.com">mayrampinto@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/mayra-mu%C3%B1oz-pinto-b177b821a/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/mayy58" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="anio">2026</span> Mayra Muñoz Pinto · Hecho con HTML, CSS y un poco de JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
