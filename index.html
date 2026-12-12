@@ -157,6 +157,50 @@
           </p>
         </article>
       </div>
+
+      <h3 class="section__subtitle">Automatización e IoT</h3>
+      <div class="grid">
+        <article class="project">
+          <header class="project__header">
+            <p class="project__meta">Proyecto personal · 2026</p>
+            <h3 class="project__title">Mini SCADA: planta de agua</h3>
+          </header>
+          <p class="project__summary">
+            Mini sistema SCADA a escala, hecho en Python y sin hardware: un PLC simulado que controla un tanque,
+            un historian que guarda las mediciones en SQLite y un panel web con alarmas, tendencias y control de la bomba.
+          </p>
+          <ul class="project__list">
+            <li>Comunicación por Modbus TCP, con reconexión automática si se cae el PLC.</li>
+            <li>API y panel web con FastAPI: login con roles (operador y visitante) validados en el servidor.</li>
+            <li>Contraseñas con hash y sal, sesión en cookie HttpOnly, consultas SQL parametrizadas y registro de auditoría.</li>
+          </ul>
+          <p class="project__role"><strong>Mi parte:</strong> proyecto individual, que continúa lo que vimos en Tecnologías para la Automatización.</p>
+          <ul class="tags" aria-label="Tecnologías">
+            <li>Python</li><li>FastAPI</li><li>SQLite</li><li>Modbus TCP</li><li>JavaScript</li><li>Chart.js</li>
+          </ul>
+          <p class="project__links">
+            <a href="https://github.com/mayy58/mini-scada" target="_blank" rel="noopener">Ver código en GitHub</a>
+          </p>
+        </article>
+
+        <article class="project">
+          <header class="project__header">
+            <p class="project__meta">Equipo de 3 · UTN FRM · 2026</p>
+            <h3 class="project__title">Casa Domótica: riego automático</h3>
+          </header>
+          <p class="project__summary">
+            Proyecto final de Tecnologías para la Automatización. Riego automático del césped con Arduino (simulado en Tinkercad),
+            modelo del sistema y análisis de estabilidad en MATLAB, y monitoreo en la nube con ThingSpeak, con alerta por mail cuando el césped está seco.
+          </p>
+          <p class="project__role"><strong>Equipo:</strong> Lucas Orsingher, Franco Giusti y yo.</p>
+          <ul class="tags" aria-label="Tecnologías">
+            <li>Arduino (C++)</li><li>MATLAB</li><li>Teoría de control</li><li>ThingSpeak (IoT)</li>
+          </ul>
+          <p class="project__links">
+            <a href="https://github.com/mayy58/casa-domotica-riego" target="_blank" rel="noopener">Ver repositorio</a>
+          </p>
+        </article>
+      </div>
     </section>
 
     <!-- Habilidades -->
@@ -172,7 +216,13 @@
         <div class="skills__group">
           <h3>Usadas en proyectos</h3>
           <ul class="tags">
-            <li>React</li><li>Node.js</li><li>Express</li><li>TypeScript</li><li>Vite</li><li>Vitest</li><li>Flutter / Dart</li><li>Spring Boot</li><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>APIs REST</li>
+            <li>React</li><li>Node.js</li><li>Express</li><li>TypeScript</li><li>Vite</li><li>Vitest</li><li>Flutter / Dart</li><li>Spring Boot</li><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>APIs REST</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3>Automatización (facultad)</h3>
+          <ul class="tags">
+            <li>Arduino</li><li>MATLAB</li><li>Modbus TCP</li><li>ThingSpeak</li>
           </ul>
         </div>
         <div class="skills__group">

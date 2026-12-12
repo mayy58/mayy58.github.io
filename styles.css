@@ -62,6 +62,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
 main { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
 .section { padding: 3.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: 4rem; }
 .section__title { font-size: 1.6rem; margin: 0 0 1.5rem; }
+.section__subtitle { font-size: 1.15rem; margin: 2.5rem 0 1rem; color: var(--muted); }
 
 /* Inicio */
 .hero { padding: 5rem 0 4rem; }
